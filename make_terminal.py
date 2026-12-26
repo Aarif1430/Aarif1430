@@ -9,7 +9,7 @@ from html import escape
 from math import sqrt
 from pathlib import Path
 
-NAME = "aarif@orbivita"
+NAME = "aarif"
 SESSION = [
     ("whoami", ["Aarif Malik, data solutions architect in London.", "Data engineering for foreign exchange trading."]),
     ("cat interests.txt", ["AI agents that write code you can trust.", "Formal verification: proving it, not just testing it."]),
