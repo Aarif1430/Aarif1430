@@ -9,9 +9,9 @@ from html import escape
 from math import sqrt
 from pathlib import Path
 
-NAME = "arif@london"
+NAME = "aarif@orbivita"
 SESSION = [
-    ("whoami", ["Arif Malik, data solutions architect in London.", "Data engineering for foreign exchange trading."]),
+    ("whoami", ["Aarif Malik, data solutions architect in London.", "Data engineering for foreign exchange trading."]),
     ("cat interests.txt", ["AI agents that write code you can trust.", "Formal verification: proving it, not just testing it."]),
     ("cat stack.txt", ["Python  SQL  Airflow  Spark  Kafka  Docker  Terraform"]),
 ]

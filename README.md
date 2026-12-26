@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="terminal.svg" width="720" alt="A terminal. whoami: Arif Malik, data solutions architect in London. Interests: AI agents that write code you can trust, and formal verification. Then two blocks collide 31 times, the first digits of π.">
+  <img src="terminal.svg" width="720" alt="A terminal. whoami: Aarif Malik, data solutions architect in London. Interests: AI agents that write code you can trust, and formal verification. Then two blocks collide 31 times, the first digits of π.">
 </p>
 
 <pre>
