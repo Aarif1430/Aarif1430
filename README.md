@@ -13,6 +13,7 @@ I do data engineering for foreign exchange trading. I’m interested in how AI a
 
 **Written**
 
+- [MurphyLaw: review the rules, not the code](https://orbivita.in/writing/murphylaw/)
 - [An intuitive introduction to neural networks](https://orbivita.in/writing/neural-networks/)
 - [Approximating π with a Monte Carlo simulation](https://orbivita.in/writing/approximating-pi/)
 - [Chaos in a double pendulum](https://orbivita.in/writing/double-pendulum/)
